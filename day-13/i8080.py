@@ -1,4 +1,3 @@
-```python
 import random
 import pyttsx3
 
